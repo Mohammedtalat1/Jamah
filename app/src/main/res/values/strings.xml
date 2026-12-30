@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">جمعة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_rules">طريقة اللعب</string>
+    <string name="cd_hero_banner">صورة ترحيبية لتطبيق جمعة للألعاب الجماعية</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_add_player">إضافة لاعب</string>
+    <string name="cd_remove_player">حذف لاعب</string>
+    <string name="cd_pause">إيقاف مؤقت</string>
+    <string name="cd_resume">استئناف</string>
+    <string name="cd_shuffle">تبديل السؤال</string>
+    <string name="cd_sound">المؤثرات الصوتية</string>
+    <string name="cd_haptics">الاهتزاز</string>
+    <string name="cd_dark_mode">الوضع الداكن</string>
+    <string name="cd_favorite">إضافة للمفضلة</string>
+</resources>

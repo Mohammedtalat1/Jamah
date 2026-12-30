@@ -1,0 +1,6 @@
+{
+  "name": "جمعة",
+  "description": "جمعة - ألعاب جماعية عربية ممتعة للتجمعات والرحلات والسهرات بدون إنترنت: برا الموضوع، جاوب غلط، ولا كلمة، على راسك، لو خيروك، والقنبلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
